@@ -1,0 +1,9 @@
+{
+  "name": "cron",
+  "version": "1.0.0",
+  "description": "定时任务：清理超时订单",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "^2.7.2"
+  }
+}

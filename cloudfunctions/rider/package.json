@@ -1,0 +1,9 @@
+{
+  "name": "rider",
+  "version": "1.0.0",
+  "description": "骑手身份、接单大厅与抢单",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "^2.7.2"
+  }
+}

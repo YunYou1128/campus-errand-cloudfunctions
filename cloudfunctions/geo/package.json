@@ -1,0 +1,10 @@
+{
+  "name": "geo",
+  "version": "1.0.0",
+  "description": "地理围栏、距离计算、IP 归属地",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "^2.7.2",
+    "ip2region": "^2.3.0"
+  }
+}

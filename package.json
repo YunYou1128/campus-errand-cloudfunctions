@@ -1,0 +1,21 @@
+{
+  "name": "paotui",
+  "version": "0.1.0",
+  "private": true,
+  "description": "跑腿小程序 · 微信小程序 + 云开发",
+  "scripts": {
+    "check": "node scripts/check-env.js",
+    "test:pricing": "node scripts/test-pricing.js",
+    "test:order": "node scripts/test-order.js",
+    "test:wallet": "node scripts/test-wallet.js",
+    "test:rider": "node scripts/test-rider.js",
+    "test:cron": "node scripts/test-cron.js",
+    "test:trial": "node scripts/test-trial.js",
+    "test": "node scripts/test-pricing.js && node scripts/test-order.js && node scripts/test-wallet.js && node scripts/test-rider.js && node scripts/test-cron.js && node scripts/test-trial.js"
+  },
+  "dependencies": {
+    "dayjs": "^1.11.23",
+    "ip2region": "^2.3.0",
+    "wx-server-sdk": "^2.7.2"
+  }
+}
